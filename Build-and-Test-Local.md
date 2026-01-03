@@ -33,3 +33,10 @@ Spark session available as 'spark'.
 scala> 
 ```
 
+# SBT Test
+```scala
+sbt scalafmtAll
+sbt "testOnly org.graphframes.pattern.PatternSuite" 
+sbt "testOnly org.graphframes.PatternMatchSuite"
+```
+
