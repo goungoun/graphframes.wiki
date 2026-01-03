@@ -2,9 +2,17 @@
 ### Now Supported 
 ```
 (u)-[*2]->(v);(v)-[e]->(w)
+(u)-[*3..5]->(v);(v)-[e]->(k)
+(u)-[*3..5]-(v);(v)-[]->(k)
 ```
 
 ## Regression Test
+### Variable length
+```
+(u)-[*3..5]->(v)
+(u)-[*3..5]-(v)
+```
+
 ### Named Edge
 ```
 (u)-[e*1]->(v)
