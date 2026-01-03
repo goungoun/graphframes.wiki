@@ -1,4 +1,40 @@
-# Let's remove fixed-length pattern from the parser
+## Test Case
+### Now Supported 
+```
+(u)-[*2]->(v);(v)-[e]->(w)
+```
+
+## Regression Test
+### Named Edge
+```
+(u)-[e*1]->(v)
+(u)-[e*3]->(v)
+```
+
+### Unanimous Edge
+```
+(u)-[*3]->(v)
+(u)-[*5]->(v)
+(u)-[*10]->(v)
+```
+
+### Reversed Edge
+```
+(u)<-[*5]-(v)
+(u)<-[*5]->(v)
+```
+
+### Bidirectional Edge
+```
+(v1)<-[e*1..2]->(v2)
+```
+
+### Unsupported Exception
+```
+(u)-[*0]->(v)
+(u)-[*]->(v)
+```
+
 
 sbt:graphframes> testOnly graphframes.pattern.PatternSuite
 ```
